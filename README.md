@@ -1,26 +1,22 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brandkit/logo/svg/host39-lockup-white.svg">
-    <img alt="Host39" src="brandkit/logo/svg/host39-lockup.svg" width="300">
-  </picture>
-</p>
+<!-- markdownlint-disable MD033 MD041 -->
 
-<p align="center">
-  <img alt="Work in progress" src="https://img.shields.io/badge/status-WIP-E07A5F?style=flat-square&labelColor=23303A">
-  <img alt="License AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-B4573A?style=flat-square&labelColor=23303A">
-</p>
+<div align="center">
 
-<h3 align="center">The home repository of the Host39 organization.</h3>
+<img src="docs/brand/logo/svg/host39-icon.svg" width="88" height="88" alt="" />
 
-<p align="center">
-  Self-hostable tools and hard-won homelab knowledge<br>
-  Everything about Host39 and its projects is on the <a href="https://github.com/host39"><b>organization page</b></a>.
-</p>
+# Host39
+
+[![Status](https://img.shields.io/badge/status-WIP-E07A5F?labelColor=23303A)](https://github.com/host39)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-B4573A?labelColor=23303A)](./LICENSE)
+
+</div>
+
+The home repository of the Host39 organization: self-hostable tools and hard-won homelab knowledge. Everything about Host39 and its projects is on the [organization page](https://github.com/host39).
 
 <p align="center">
   <a href="https://github.com/host39">Organization page</a> ·
   <a href="profile/README.md">Profile source</a> ·
-  <a href="brandkit">Brand kit</a> ·
+  <a href="docs/brand">Brand kit</a> ·
   <a href="LICENSE">License</a> ·
   <a href="TRADEMARKS.md">Brand policy</a>
 </p>
