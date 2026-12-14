@@ -5,7 +5,7 @@ The source code in Host39 repositories is licensed under the GNU Affero General 
 ## What is covered
 
 - The name "Host39"
-- Everything in the [`brandkit`](brandkit) folder: logos, the "39" badge, wordmarks, icons, banners, avatars, colors as used together as a brand identity, and the brand guidelines
+- Everything in the [`docs/brand`](docs/brand) folder: logos, the "39" icon, wordmarks, icons, banners, avatars, and colors as used together as a brand identity
 - Any other logo or mark that identifies a Host39 project
 
 All rights to these are reserved.

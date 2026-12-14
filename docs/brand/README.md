@@ -1,19 +1,20 @@
-# Host39 brand kit
+# Host39 Brand Kit
 
-v1.0, November 2026. Start with **Host39-Brand-Guidelines.pdf**.
+The logo, icons, social images, and colors of the Host39 organization. The two zips are the Taskies and RustInit brand kits, kept here for download.
 
-## What's inside
+## What's Inside
 
 - `logo/svg` and `logo/png`: the logo in three forms, each in a dark and a white version.
-  - `host39-lockup`: badge plus wordmark. Use this wherever there is room.
-  - `host39-badge`: the "39" mark on its own, for avatars and icons.
+  - `host39-lockup`: icon plus wordmark. Use this wherever there is room.
+  - `host39-icon`: the "39" mark on its own, for avatars, icons, and README headers.
   - `host39-wordmark`: "Host39" text only.
   - Files ending in `-white` / `-light` are for dark backgrounds.
 - `icons`: app icon PNGs from 16 to 1024 px, plus `favicon.ico`, `favicon.svg`, `apple-touch-icon-180.png` and `android-chrome-192.png`.
 - `social`: `github-avatar-500` (org picture) and `banner-1280x640` (repo social preview, README header).
-- `colors`: `palette.css` (CSS variables), `tokens.json` and `palette.png`.
+- `taskies-brand-kit.zip` and `rustinit-brand-kit.zip`: the Taskies and RustInit kits as downloads.
+- `colors`: `tokens.css` (CSS variables), `tokens.json` and `palette.png`.
 
-## Quick use
+## Quick Use
 
 GitHub org picture: upload `social/github-avatar-500.png`.
 Repo social preview: Settings, General, Social preview, upload `social/banner-1280x640.png`.

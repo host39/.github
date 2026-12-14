@@ -1,21 +1,22 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/host39/.github/main/brandkit/logo/svg/host39-badge-light.svg">
-    <img alt="Host39" src="https://raw.githubusercontent.com/host39/.github/main/brandkit/logo/svg/host39-badge.svg" width="112">
-  </picture>
-</p>
+<!-- markdownlint-disable MD033 MD041 -->
 
-<p align="center">
-  <img alt="Work in progress" src="https://img.shields.io/badge/status-WIP-E07A5F?style=flat-square&labelColor=23303A">
-  <img alt="Self-hosted" src="https://img.shields.io/badge/self--hosted-first-6FA287?style=flat-square&labelColor=23303A">
-  <img alt="Homelab" src="https://img.shields.io/badge/built%20in%20a-homelab-6B7780?style=flat-square&labelColor=23303A">
-  <img alt="License AGPL-3.0" src="https://img.shields.io/badge/license-AGPL--3.0-B4573A?style=flat-square&labelColor=23303A">
-  <img alt="Open source" src="https://img.shields.io/badge/open-source-DCE3E8?style=flat-square&labelColor=23303A">
-</p>
+<div align="center">
 
-<h3 align="center">Self-hostable tools and hard-won homelab knowledge</h3>
+<img src="https://raw.githubusercontent.com/host39/.github/main/docs/brand/logo/svg/host39-icon.svg" width="88" height="88" alt="" />
 
-<p align="center"><b>New to homelabbing, or years in and tired of cloud subscriptions? There is something here for you.</b></p>
+# Host39
+
+[![Status](https://img.shields.io/badge/status-WIP-E07A5F?labelColor=23303A)](https://github.com/host39)
+[![Self-hosted](https://img.shields.io/badge/self--hosted-first-6FA287?labelColor=23303A)](https://github.com/host39)
+[![Homelab](https://img.shields.io/badge/built%20in%20a-homelab-6B7780?labelColor=23303A)](https://github.com/host39/wikilab)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-B4573A?labelColor=23303A)](https://github.com/host39/.github/blob/main/LICENSE)
+[![Open source](https://img.shields.io/badge/open-source-DCE3E8?labelColor=23303A)](https://github.com/host39)
+
+Self-hostable tools and hard-won homelab knowledge
+
+**New to homelabbing, or years in and tired of cloud subscriptions? There is something here for you.**
+
+</div>
 
 ---
 
