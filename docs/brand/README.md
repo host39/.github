@@ -1,6 +1,6 @@
 # Host39 Brand Kit
 
-The logo, icons, social images, and colors of the Host39 organization. The two zips are the Taskies and RustInit brand kits, kept here for download.
+The logo, icons, social images, and colors of the Host39 organization. The `*-brand-kit.zip` files are the product brand kits, kept here for download.
 
 ## What's Inside
 
@@ -11,7 +11,7 @@ The logo, icons, social images, and colors of the Host39 organization. The two z
   - Files ending in `-white` / `-light` are for dark backgrounds.
 - `icons`: app icon PNGs from 16 to 1024 px, plus `favicon.ico`, `favicon.svg`, `apple-touch-icon-180.png` and `android-chrome-192.png`.
 - `social`: `github-avatar-500` (org picture) and `banner-1280x640` (repo social preview, README header).
-- `taskies-brand-kit.zip` and `rustinit-brand-kit.zip`: the Taskies and RustInit kits as downloads.
+- `<name>-brand-kit.zip`: each product's kit as a download (beats, Habits, Headquarter, Milestones, neighborhood, rolodex, RSAuth, RustInit, Taskies, wikilab).
 - `colors`: `tokens.css` (CSS variables), `tokens.json` and `palette.png`.
 
 ## Quick Use
