@@ -57,15 +57,6 @@ Self-hostable tools and hard-won homelab knowledge
   <tr><td><a href="https://github.com/host39/lib-rustauth"><b>lib-rustauth</b></a></td><td>Rust library for authentication.</td></tr>
 </table>
 
-<h2 align="center">Templates</h2>
-
-<p align="center">Start your own project from these. Open the repository and click <b>Use this template</b>.</p>
-
-<table align="center">
-  <tr><th width="190">Template</th><th width="550">What it is</th></tr>
-  <tr><td><a href="https://github.com/host39/template-rust-init"><b>template-rust-init</b></a></td><td>Starter template for new Rust projects.</td></tr>
-</table>
-
 ---
 
 <p align="center">
