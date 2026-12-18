@@ -48,15 +48,6 @@ Self-hostable tools and hard-won homelab knowledge
   <tr><td><a href="https://github.com/host39/neighborhood"><b>neighborhood</b></a></td><td>An open-source alternative to MyGate for housing communities.</td></tr>
 </table>
 
-<h2 align="center">Auth and building blocks</h2>
-
-<table align="center">
-  <tr><th width="190">Repository</th><th width="550">What it is</th></tr>
-  <tr><td><a href="https://github.com/host39/goauth"><b>goauth</b></a></td><td>A simple HTTP server that handles authentication.</td></tr>
-  <tr><td><a href="https://github.com/host39/lib-goauth"><b>lib-goauth</b></a></td><td>Go library for authentication.</td></tr>
-  <tr><td><a href="https://github.com/host39/lib-rustauth"><b>lib-rustauth</b></a></td><td>Rust library for authentication.</td></tr>
-</table>
-
 ---
 
 <p align="center">
