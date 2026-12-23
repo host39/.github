@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 830" width="1000" height="830" role="img" font-family="Inter, -apple-system, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title>How the Host39 repositories fit together</title>
+<defs><marker id="quiet" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#B3C0C9"/></marker><marker id="ember" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#F0957C"/></marker><marker id="sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#8CC2A5"/></marker></defs>
+<rect x="0" y="0" width="1000" height="830" rx="16" fill="#182129"/>
+<rect x="24" y="24" width="952" height="78" rx="12" fill="#DCE3E8"/>
+<text x="48" y="57" font-size="20" font-weight="700" fill="#23303A" text-anchor="start">Infraflow</text>
+<text x="48" y="82" font-size="14" font-weight="400" fill="#41525E" text-anchor="start">Builds the homelab from text files, one command per machine</text>
+<text x="952" y="57" font-size="14" font-weight="400" fill="#41525E" text-anchor="end">Today: Debian, firewall, Tailscale, Docker, nginx, Nextcloud</text>
+<text x="952" y="82" font-size="14" font-weight="400" fill="#41525E" text-anchor="end">Planned: the Host39 apps and Headquarter</text>
+<path d="M306 102V160" fill="none" stroke="#B3C0C9" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#quiet)"/>
+<text x="320" y="137" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">will deploy</text>
+<path d="M856 102V160" fill="none" stroke="#B3C0C9" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#quiet)"/>
+<text x="870" y="137" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">will deploy</text>
+<rect x="24" y="164" width="564" height="468" rx="16" fill="#202C35" stroke="#445663" stroke-width="1.5"/>
+<text x="44" y="194" font-size="17" font-weight="700" fill="#F7F5F0" text-anchor="start">Self-Hosted Apps</text>
+<circle cx="418" cy="189" r="5" fill="#F0957C"/>
+<text x="430" y="194" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">has an MCP server</text>
+<rect x="44" y="212" width="148" height="56" rx="10" fill="#2C3A45"/>
+<text x="58" y="235" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Milestones</text>
+<text x="58" y="254" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Long-term projects</text>
+<circle cx="176" cy="229" r="5" fill="#F0957C"/>
+<rect x="232" y="212" width="148" height="56" rx="10" fill="#2C3A45"/>
+<text x="246" y="235" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Taskies</text>
+<text x="246" y="254" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Daily to-do list</text>
+<circle cx="364" cy="229" r="5" fill="#F0957C"/>
+<rect x="420" y="212" width="148" height="56" rx="10" fill="#2C3A45"/>
+<text x="434" y="235" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Habits</text>
+<text x="434" y="254" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Daily routines</text>
+<path d="M195 240H229" fill="none" stroke="#8CC2A5" stroke-width="2" marker-start="url(#sage)" marker-end="url(#sage)"/>
+<path d="M383 240H417" fill="none" stroke="#8CC2A5" stroke-width="2" marker-start="url(#sage)" marker-end="url(#sage)"/>
+<path d="M118 270V292H494V272" fill="none" stroke="#8CC2A5" stroke-width="2" marker-end="url(#sage)"/>
+<text x="306" y="312" font-size="13" font-weight="400" fill="#8CC2A5" text-anchor="middle">optional links between tasks, plans and habits</text>
+<rect x="44" y="330" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="58" y="353" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Rolodex</text>
+<text x="58" y="372" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Contacts</text>
+<circle cx="194" cy="347" r="5" fill="#F0957C"/>
+<rect x="223" y="330" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="237" y="353" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Fairshare</text>
+<text x="237" y="372" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Shared expenses</text>
+<circle cx="373" cy="347" r="5" fill="#F0957C"/>
+<rect x="402" y="330" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="416" y="353" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">NetworthDB</text>
+<text x="416" y="372" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Personal finances</text>
+<circle cx="552" cy="347" r="5" fill="#F0957C"/>
+<rect x="44" y="396" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="58" y="419" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Homebeats</text>
+<text x="58" y="438" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Music library</text>
+<circle cx="194" cy="413" r="5" fill="#F0957C"/>
+<rect x="223" y="396" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="237" y="419" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Morpheus</text>
+<text x="237" y="438" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Sleep tracking</text>
+<circle cx="373" cy="413" r="5" fill="#F0957C"/>
+<rect x="402" y="396" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="416" y="419" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Chisel</text>
+<text x="416" y="438" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Home interiors</text>
+<circle cx="552" cy="413" r="5" fill="#F0957C"/>
+<rect x="44" y="462" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="58" y="485" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Fileso</text>
+<text x="58" y="504" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Files</text>
+<rect x="223" y="462" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="237" y="485" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Inkspace</text>
+<text x="237" y="504" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Office documents</text>
+<rect x="402" y="462" width="166" height="56" rx="10" fill="#2C3A45"/>
+<text x="416" y="485" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Neighborhood</text>
+<text x="416" y="504" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Housing community</text>
+<rect x="44" y="548" width="524" height="64" rx="10" fill="#2C3A45" stroke="#F0957C" stroke-width="1.5"/>
+<text x="60" y="575" font-size="16" font-weight="700" fill="#F7F5F0" text-anchor="start">Copilot</text>
+<text x="60" y="597" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">One chat for all your AI models. Can use anything with an MCP server.</text>
+<rect x="736" y="164" width="240" height="468" rx="16" fill="#202C35" stroke="#445663" stroke-width="1.5"/>
+<text x="756" y="194" font-size="17" font-weight="700" fill="#F7F5F0" text-anchor="start">Network and Monitoring</text>
+<rect x="756" y="212" width="200" height="106" rx="10" fill="#2C3A45"/>
+<text x="772" y="239" font-size="16" font-weight="700" fill="#F7F5F0" text-anchor="start">ZTNET</text>
+<circle cx="940" cy="229" r="5" fill="#F0957C"/>
+<text x="772" y="261" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">The private network,</text>
+<text x="772" y="279" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">on Tailscale or Headscale:</text>
+<text x="772" y="297" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">phones, computers, routers</text>
+<rect x="756" y="408" width="200" height="124" rx="10" fill="#2C3A45"/>
+<text x="772" y="435" font-size="16" font-weight="700" fill="#F7F5F0" text-anchor="start">Headquarter</text>
+<circle cx="940" cy="425" r="5" fill="#F0957C"/>
+<text x="772" y="457" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">The control room:</text>
+<text x="772" y="475" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">app portal, health, logs,</text>
+<text x="772" y="493" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">and a small agent on</text>
+<text x="772" y="511" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">each device</text>
+<path d="M800 320V404" fill="none" stroke="#B3C0C9" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#quiet)"/>
+<text x="812" y="348" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">can add the</text>
+<text x="812" y="365" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Headquarter agent,</text>
+<text x="812" y="382" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">once released</text>
+<path d="M754 262H592" fill="none" stroke="#B3C0C9" stroke-width="2" marker-end="url(#quiet)"/>
+<text x="662" y="233" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="middle">private way in</text>
+<text x="662" y="251" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="middle">from anywhere</text>
+<path d="M754 470H592" fill="none" stroke="#B3C0C9" stroke-width="2" marker-end="url(#quiet)"/>
+<text x="662" y="441" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="middle">watches health,</text>
+<text x="662" y="459" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="middle">containers, logs</text>
+<path d="M568 580H732" fill="none" stroke="#F0957C" stroke-width="2" marker-end="url(#ember)"/>
+<text x="662" y="569" font-size="13" font-weight="400" fill="#F0957C" text-anchor="middle">asks over MCP</text>
+<path d="M306 668V636" fill="none" stroke="#B3C0C9" stroke-width="2" marker-end="url(#quiet)"/>
+<path d="M856 668V536" fill="none" stroke="#B3C0C9" stroke-width="2" marker-end="url(#quiet)"/>
+<rect x="24" y="670" width="952" height="50" rx="12" fill="#2C3A45" stroke="#445663" stroke-width="1.5"/>
+<text x="44" y="701" font-size="16" font-weight="700" fill="#F7F5F0" text-anchor="start">RSAuth</text>
+<text x="112" y="701" font-size="14" font-weight="400" fill="#B3C0C9" text-anchor="start">Sign-in and encryption library built into every app, Headquarter and SSHable</text>
+<text x="956" y="701" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="end">atb00ker/rsauth</text>
+<path d="M260 720V744" fill="none" stroke="#B3C0C9" stroke-width="2" marker-end="url(#quiet)"/>
+<rect x="24" y="748" width="470" height="56" rx="10" fill="#2C3A45"/>
+<text x="38" y="771" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">SSHable</text>
+<text x="38" y="790" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">Remembers how to sign in to every machine. Runs on your computer.</text>
+<rect x="506" y="748" width="470" height="56" rx="10" fill="#2C3A45"/>
+<text x="520" y="771" font-size="15" font-weight="600" fill="#F7F5F0" text-anchor="start">Wikilab</text>
+<text x="520" y="790" font-size="13" font-weight="400" fill="#B3C0C9" text-anchor="start">A beginner&#x27;s guide to homelabs. Planned, nothing to read yet.</text>
+</svg>
