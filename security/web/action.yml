@@ -1,0 +1,30 @@
+name: Web scans
+description: Starts the repository's own server and scans it with Nmap, ffuf, OWASP ZAP and Nuclei.
+
+inputs:
+  dockerfile:
+    description: The server's Dockerfile
+    default: apps/api/Dockerfile
+  env-file:
+    description: The server's environment file
+    default: apps/api/.env.sample
+  port:
+    description: The server's port
+    default: "3000"
+  migrate:
+    description: Arguments that make the image migrate the database, when the server does not
+    default: ""
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends nmap ffuf
+    - shell: bash
+      env:
+        ACTION: ${{ github.action_path }}
+        DOCKERFILE: ${{ inputs.dockerfile }}
+        APP_ENV: ${{ inputs.env-file }}
+        PORT: ${{ inputs.port }}
+        MIGRATE: ${{ inputs.migrate }}
+      run: bash "$ACTION/../web.sh" .

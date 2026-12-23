@@ -1,0 +1,16 @@
+name: Code scans
+description: Gitleaks, Trivy, Checkov and Semgrep. Needs a checkout with fetch-depth 0.
+
+inputs:
+  base:
+    description: Fail on findings that are new since this commit. Empty scans everything and only counts.
+    default: ""
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        BASE: ${{ inputs.base }}
+        ACTION: ${{ github.action_path }}
+      run: bash "$ACTION/../code.sh" . $BASE

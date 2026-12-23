@@ -1,0 +1,72 @@
+# The scanners and the test stack, pinned by digest. Dependabot updates them.
+name: security-scan
+
+services:
+  gitleaks:
+    image: zricethezav/gitleaks:v8.30.1@sha256:c00b6bd0aeb3071cbcb79009cb16a60dd9e0a7c60e2be9ab65d25e6bc8abbb7f
+    volumes: ["${REPO:-.}:/repo:ro", "${OUT:-.}:/out"]
+    working_dir: /repo
+    # The checkout belongs to another user than the container's.
+    environment: &git
+      GIT_CONFIG_COUNT: 1
+      GIT_CONFIG_KEY_0: safe.directory
+      GIT_CONFIG_VALUE_0: "*"
+
+  trivy:
+    image: aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36
+    volumes: ["${REPO:-.}:/repo:ro", "${OUT:-.}:/out", "trivy:/root/.cache/trivy"]
+    working_dir: /repo
+
+  checkov:
+    image: bridgecrew/checkov:3.4.15@sha256:acd111fb24e3d81856817aa2fbd113f39f0d40fcc895fb7670e5421731a053bc
+    volumes: ["${REPO:-.}:/repo:ro", "${OUT:-.}:/out"]
+    working_dir: /repo
+
+  semgrep:
+    image: semgrep/semgrep:1.189.0@sha256:2408c330d17e5454690bb878ecbe48161ca20dca131c763128f0dc4b01e27d40
+    # Writable: comparing with a base commit adds a temporary Git worktree.
+    volumes: ["${REPO:-.}:/src", "${OUT:-.}:/out"]
+    working_dir: /src
+    environment: *git
+
+  zap:
+    image: zaproxy/zap-stable:2.17.1@sha256:d0fa70b1d435b883ed66ab97f8b50a5406dc75e9fbaeef80a8884293c8f9437c
+    volumes: ["${OUT:-.}:/zap/wrk"]
+    networks: [scan]
+
+  nuclei:
+    image: projectdiscovery/nuclei:v3.11.1@sha256:582d5546902e67052097cb2d07296c642d50a1afc5e44623cb038845df9a32eb
+    volumes: ["${OUT:-.}:/out", "${TEMPLATES:-.}:/templates:ro"]
+    networks: [scan]
+
+  db:
+    image: postgres:18.6@sha256:e3d24f6906d0760bf4da0dae872415391ededefad23fd471c47dc53b0ddf3c42
+    environment:
+      POSTGRES_DB: ${DB_NAME:-app}
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes: ["${INIT_SQL:-/dev/null}:/docker-entrypoint-initdb.d/init.sql:ro"]
+    healthcheck:
+      # Over TCP, because the server that runs the init script listens on the socket only.
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 2s
+      retries: 20
+    networks: [scan]
+
+  app:
+    image: ${APP_IMAGE:-security-scan-app}
+    env_file:
+      - path: ${APP_ENV:-/dev/null}
+        format: raw
+    environment:
+      HOST: 0.0.0.0
+      DB_HOST: db
+    networks: [scan]
+
+volumes:
+  trivy:
+
+networks:
+  # No way out, so a scan can only ever reach the containers above.
+  scan:
+    internal: true

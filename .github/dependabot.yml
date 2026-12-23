@@ -6,3 +6,10 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+
+  - package-ecosystem: docker-compose
+    directory: /security
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
