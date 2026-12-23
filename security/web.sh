@@ -5,6 +5,7 @@
 #   web.sh <repository>
 # DOCKERFILE   the server's Dockerfile (apps/api/Dockerfile)
 # APP_ENV      its environment file (apps/api/.env.sample)
+# EXTRA_ENV    lines that replace some of that file
 # PORT         its port (3000)
 # MIGRATE      arguments that make the image migrate the database, when the server does not
 # APP_IMAGE    an image that is already built, instead of DOCKERFILE
@@ -14,10 +15,23 @@ cd "$1"
 OUT=${OUT:-$(mktemp -d)}
 APP_ENV=$PWD/${APP_ENV:-apps/api/.env.sample}
 PORT=${PORT:-3000}
-[[ -f "$APP_ENV" ]] || APP_ENV=/dev/null
-DB_NAME=$(sed -n 's/^DB_NAME=//p' "$APP_ENV")
 [[ ! -f scripts/init-local-db.sql ]] || export INIT_SQL=$PWD/scripts/init-local-db.sql
 TEMPLATES=$(mktemp -d)
+# Only the sign-in library can make this one. It is thrown away with the scan's database.
+opaque="opaque-v1:WSw6lCyyEEoHyikgt6hWSW033-5axKpy4QWJ1qzT1a5bCf5kzdEXv0u7a6vjDeCTLe49zMWiX5eRwSX0"
+opaque+="gw7ttvORLrbRslVGBMpL4pa36zFGaCeT5N3KEMiE0BZQCtMB_kVfN2y4Cv2Y__Bh7NAEhfM30T20zxf4f4xF8OODS1w"
+# A later line wins over an earlier one, and an empty setting does not hide a default.
+{
+  key=$(openssl rand -base64 32)
+  echo "SECRET_KEY=$key"
+  echo "AUTH_ENCRYPTION_KEY=$(tr '+/' '-_' <<<"$key" | tr -d '=')"
+  echo "AUTH_SETUP_TOKEN=$(openssl rand -hex 32)"
+  echo "AUTH_OPAQUE_SETUP=$opaque"
+  [[ ! -f "$APP_ENV" ]] || grep -vE '^[A-Z_]+=$' "$APP_ENV"
+  printf '\n%s\n' "${EXTRA_ENV:-}"
+} >"$TEMPLATES/app.env"
+APP_ENV=$TEMPLATES/app.env
+DB_NAME=$(sed -n 's/^DB_NAME=//p' "$APP_ENV" | tail -1)
 chmod 777 "$OUT"
 export OUT APP_ENV DB_NAME TEMPLATES
 
@@ -26,7 +40,16 @@ trap 'compose down --volumes >/dev/null 2>&1; rm -rf -- "$TEMPLATES"' EXIT
 
 if [[ -z "${APP_IMAGE:-}" ]]; then
   export APP_IMAGE=security-scan-app
-  docker build --quiet -f "${DOCKERFILE:-apps/api/Dockerfile}" -t "$APP_IMAGE" .
+  echo "::group::Build the server"
+  DOCKERFILE=${DOCKERFILE:-apps/api/Dockerfile}
+  if grep -qs '^docs = ' "${DOCKERFILE%/*}/Cargo.toml"; then
+    # Published images leave the OpenAPI document out, but ZAP learns the routes from it. The
+    # server's own build is the last one in the file.
+    sed -zE 's/(.*)--no-default-features/\1--features docs --no-default-features/' "$DOCKERFILE"
+  else
+    cat "$DOCKERFILE"
+  fi | docker build -f - -t "$APP_IMAGE" .
+  echo "::endgroup::"
 fi
 
 [[ -z "$DB_NAME" ]] || compose up -d --wait db
@@ -52,7 +75,6 @@ echo "::endgroup::"
 
 echo "::group::OWASP ZAP"
 compose run --rm -T zap zap-baseline.py -t "http://app:$PORT" -J zap-pages.json -I -s
-# The OpenAPI document that the servers offer in local mode names every route.
 if curl -fsS "http://$host:$PORT/doc" 2>/dev/null | jq -e .openapi >/dev/null 2>&1; then
   compose run --rm -T zap zap-api-scan.py -t "http://app:$PORT/doc" -f openapi -J zap-api.json -I -s
 fi

@@ -19,7 +19,8 @@ check() { # name command...
   echo "::endgroup::"
 }
 
-trivy=(trivy fs --quiet --scanners "vuln,misconfig" --severity "HIGH,CRITICAL" --ignore-unfixed)
+trivy=(trivy fs --quiet --scanners "vuln,misconfig" --severity "HIGH,CRITICAL" --ignore-unfixed
+  --skip-dirs "**/node_modules,**/target")
 [[ ! -f "$REPO/.trivyignore.yaml" ]] || trivy+=(--ignorefile .trivyignore.yaml)
 # Skipped: a tidy-up rule for Ansible blocks, and inputs of manually started workflows.
 checkov=(checkov -d . --quiet --compact --skip-download --skip-check "CKV2_ANSIBLE_3,CKV_GHA_7"
