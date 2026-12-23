@@ -12,7 +12,7 @@ All rights to these are reserved.
 
 ## What you may do without asking
 
-- Refer to Host39 and its projects by name, truthfully, for example "runs on Host39 taskies" or "a fork of host39/beats"
+- Refer to Host39 and its projects by name, truthfully, for example "runs on Host39 taskies" or "a fork of host39/homebeats"
 - Show the logo unmodified when writing about, reviewing or linking to Host39 projects
 - Use the brand assets when contributing to Host39 repositories
 

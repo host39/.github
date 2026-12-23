@@ -1,0 +1,15 @@
+# editor
+.idea
+*.swp
+*~
+
+# os
+.DS_Store
+Thumbs.db
+
+# Claude Code personal overrides
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Python
+__pycache__/

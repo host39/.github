@@ -34,7 +34,7 @@ Outfit (headings, wordmark) and Inter (body), both free on Google Fonts. The log
 ## Colors
 
 | Name | Hex | Use |
-|---|---|---|
+| --- | --- | --- |
 | Ink | #23303A | Logo, headings, body text |
 | Paper | #F7F5F0 | Background |
 | Ember | #E07A5F | Accent shapes, the power dot |
