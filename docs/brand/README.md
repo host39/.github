@@ -41,3 +41,7 @@ Outfit (headings, wordmark) and Inter (body), both free on Google Fonts. The log
 | Ember Text | #B4573A | Ember for words on light backgrounds |
 | Sage | #6FA287 | Status: online, success |
 | Mist | #DCE3E8 | Fills, dividers |
+
+## Trademark
+
+The Host39™ name and logo and the project logos in the zip files are trademarks. The repository's license does not cover them, and nobody may use them for another project. See [TRADEMARKS.md](../../TRADEMARKS.md).

@@ -1,14 +1,18 @@
 # Host39 brand policy
 
-The source code in Host39 repositories is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0) unless a repository says otherwise. That license covers code only. It does **not** grant any rights to the Host39 name, logos, icons or other brand assets.
+The Host39™ name and logo™ are trademarks of [Host39](https://github.com/host39). The logo of each Host39 project is a trademark of that project, identifies that project only and may not be used for another one. The ™ sign is a claim to these marks. They are not registered.
+
+Each repository states its own license. This repository is under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0). These licenses do **not** grant any rights to the Host39 name or to the names, logos, icons and other brand assets of the projects.
 
 ## What is covered
 
 - The name "Host39"
 - Everything in the [`docs/brand`](docs/brand) folder: logos, the "39" icon, wordmarks, icons, banners, avatars, and colors as used together as a brand identity
-- Any other logo or mark that identifies a Host39 project
+- The brand kits of the projects in that folder, and any other logo that identifies a Host39 project
 
 All rights to these are reserved.
+
+The `TRADEMARKS.md` file in a project's repository says what that project claims. Some project names are words that others own or use, and there only the logo is claimed. Logos and icons made by others stay under their own terms.
 
 ## What you may do without asking
 
@@ -25,9 +29,9 @@ All rights to these are reserved.
 
 ## Forks and modified versions
 
-The AGPL-3.0 lets you fork and modify the code under its terms. If you distribute or host a modified version, remove the Host39 name and logos from it and give it your own name. You may still state that it is based on the original Host39 project.
+The license of a repository says how you may fork and modify its code. If you distribute or host a modified version, remove the Host39 name, the project name and the logos from it and give it your own name. You may still state that it is based on the original Host39 project.
 
-This is the "declining to grant rights under trademark law" allowed by section 7(e) of the AGPL-3.0.
+For repositories under the AGPL-3.0, this is the "declining to grant rights under trademark law" allowed by section 7(e) of the AGPL-3.0.
 
 ## Questions
 
