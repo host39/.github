@@ -11,7 +11,7 @@ The logo, icons, social images, and colors of the Host39 organization. The `*-br
   - Files ending in `-white` / `-light` are for dark backgrounds.
 - `icons`: app icon PNGs from 16 to 1024 px, plus `favicon.ico`, `favicon.svg`, `apple-touch-icon-180.png` and `android-chrome-192.png`.
 - `social`: `github-avatar-500` (org picture) and `banner-1280x640` (repo social preview, README header).
-- `<name>-brand-kit.zip`: each product's kit as a download (beats, Habits, Headquarter, Milestones, neighborhood, rolodex, Taskies, wikilab). `taskies-brand-kit-v2.zip` has the current Taskies logo; the kit without `-v2` keeps the first one.
+- `<name>-brand-kit.zip`: each product's kit as a download (beats, Habits, Headquarter, Milestones, neighborhood, Taskies, wikilab). The Taskies file is `taskies-brand-kit-v2.zip`. The Rolodex kit is in `docs/brand` of [its repository](https://github.com/host39/rolodex/tree/main/docs/brand).
 - `colors`: `tokens.css` (CSS variables), `tokens.json` and `palette.png`.
 
 ## Quick Use
