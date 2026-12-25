@@ -75,5 +75,5 @@ Every app runs on its own. The server apps each need Docker and their own Postgr
 
 <p align="center">
   <sub>Most projects here are early and have no stable release yet. Expect rough edges, and expect things to get better.</sub><br>
-  <sub>Each repository states its own license. The Host39 name and logo are covered by the <a href="https://github.com/host39/.github/blob/main/TRADEMARKS.md">brand policy</a>.</sub>
+  <sub>Each repository states its own license. Logo reuse is covered by the <a href="https://github.com/host39/.github/blob/main/BRANDING.md">brand policy</a>.</sub>
 </p>

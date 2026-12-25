@@ -18,5 +18,5 @@ The home repository of the Host39 organization: self-hostable tools and hard-won
   <a href="profile/README.md">Profile source</a> ·
   <a href="docs/brand">Brand kit</a> ·
   <a href="LICENSE">License</a> ·
-  <a href="TRADEMARKS.md">Brand policy</a>
+  <a href="BRANDING.md">Brand policy</a>
 </p>
