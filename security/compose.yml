@@ -18,7 +18,7 @@ services:
     working_dir: /repo
 
   checkov:
-    image: bridgecrew/checkov:3.4.15@sha256:acd111fb24e3d81856817aa2fbd113f39f0d40fcc895fb7670e5421731a053bc
+    image: bridgecrew/checkov:3.4.20@sha256:1c5f618d66e66483f015ece1beded362239ab77ac9de6841a3c89c44b2dadfb3
     volumes: ["${REPO:-.}:/repo:ro", "${OUT:-.}:/out"]
     working_dir: /repo
 
